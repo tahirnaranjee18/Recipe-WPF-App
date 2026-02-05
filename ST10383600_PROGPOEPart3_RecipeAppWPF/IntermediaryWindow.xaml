@@ -1,0 +1,11 @@
+﻿<Window x:Class="ST10383600_PROGPOEPart3_RecipeAppWPF.IntermediaryWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Select Option" Height="200" Width="400">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Width="200">
+            <Button Content="Display All Recipes" Width="150" Click="DisplayAllRecipes_Click"/>
+            <Button Content="Select Another Option" Width="150" Margin="0,10" Click="SelectAnotherOption_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
